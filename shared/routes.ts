@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { insertSubscriberSchema } from './schema';
+import { insertSubscriberSchema, insertProgramSchema, programs } from './schema';
 
 export const errorSchemas = {
   validation: z.object({
@@ -21,6 +21,15 @@ export const api = {
         201: z.object({ success: z.boolean(), message: z.string() }),
         400: errorSchemas.validation,
         500: errorSchemas.internal,
+      },
+    },
+  },
+  programs: {
+    list: {
+      method: 'GET' as const,
+      path: '/api/programs',
+      responses: {
+        200: z.array(z.custom<typeof programs.$inferSelect>()),
       },
     },
   },
