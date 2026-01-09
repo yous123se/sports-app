@@ -8,7 +8,7 @@ import { Form, FormControl, FormField, FormItem, FormMessage } from "@/component
 import { useSubscribeToNewsletter } from "@/hooks/use-newsletter";
 import { insertSubscriberSchema } from "@shared/schema";
 
-export function Footer() {
+export default function Footer() {
   const subscribeMutation = useSubscribeToNewsletter();
 
   const form = useForm({

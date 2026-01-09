@@ -1,8 +1,8 @@
-import { Navbar } from "@/components/Navbar";
+import Navbar from "@/components/Navbar";
 import { FeaturesSection } from "@/components/FeaturesSection";
 import { ProgramsSection } from "@/components/ProgramsSection";
 import { ReviewsCarousel } from "@/components/ReviewsCarousel";
-import { Footer } from "@/components/Footer";
+import Footer from "@/components/Footer";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
